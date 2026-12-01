@@ -1,5 +1,5 @@
 #  Vintaverse 
-#  The Smart Future Of Technology
+#  We Make Complex Digital Products Easier to Use.
 
 **`Digital Craftsman (UI/UX Designer / Front-end Engineer / Creator)`**
 
