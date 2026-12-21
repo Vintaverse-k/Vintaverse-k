@@ -15,14 +15,16 @@ Vintaverse is a global UX/UI design agency creating seamless user experiences an
 ## Selected Work
 Explore our full portfolio on **[Behance](https://www.behance.net/vintaverse)**
 
-- [Real Estate Website](https://www.behance.net/gallery/238879985/Real-Estate-Website)
-- [Tikorix — CRM Website UI Kit](https://www.behance.net/gallery/238557567/Tikorix-Professional-CRM-Website-UI-Kit)
-- [OraCare — Dental Website](https://www.behance.net/gallery/238485431/OraCare-Dental-Website)
-- [Roof Protection Website](https://www.behance.net/gallery/238880263/Roof-Protection-Website)
-- [Tour & Travel Mobile App UI Kit](https://www.behance.net/gallery/238484839/Tour-Travel-Mobile-App-UI-Kit)
-- [Ecomm Management Dashboard](https://www.behance.net/gallery/238351659/Ecomm-Management-Dashboard)
-- [Modern Hotel Website in Figma](https://www.behance.net/gallery/235415753/Modern-Hotel-Website-in-Figma-Responsive-Booking)
-- [Task Management Tool App Design](https://www.behance.net/gallery/234886083/Task-Management-Tool-App-Design)
+<div align="center">
+<a href="https://www.behance.net/gallery/238879985/Real-Estate-Website"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image1.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/238557567/Tikorix-Professional-CRM-Website-UI-Kit"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image2.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/238485431/OraCare-Dental-Website"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image3.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/238880263/Roof-Protection-Website"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image4.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/238484839/Tour-Travel-Mobile-App-UI-Kit"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image5.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/238351659/Ecomm-Management-Dashboard"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image6.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/235415753/Modern-Hotel-Website-in-Figma-Responsive-Booking"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image7.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/234886083/Task-Management-Tool-App-Design"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image8.png" width="240"/></a>
+</div>
 
 ## Tech Stack
 
