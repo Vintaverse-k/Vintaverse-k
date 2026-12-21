@@ -16,6 +16,8 @@ Vintaverse is a global UX/UI design agency creating seamless user experiences an
 Explore our full portfolio on **[Behance](https://www.behance.net/vintaverse)**
 
 <div align="center">
+<a href="https://www.behance.net/gallery/258727079/AURELLE-SKIN-Luxury-Skincare-Launch"><img src="https://mir-s3-cdn-cf.behance.net/projects/max_808/781b77258727079.Y3JvcCw5NTgsNzUwLDIxLDA.png" width="240"/></a>
+<a href="https://www.behance.net/gallery/258684359/Sunlo-Music-Streaming-App-UIUX-Case-Study"><img src="https://mir-s3-cdn-cf.behance.net/projects/max_808/ccca5a258684359.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.jpg" width="240"/></a>
 <a href="https://www.behance.net/gallery/238879985/Real-Estate-Website"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image1.png" width="240"/></a>
 <a href="https://www.behance.net/gallery/238557567/Tikorix-Professional-CRM-Website-UI-Kit"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image2.png" width="240"/></a>
 <a href="https://www.behance.net/gallery/238485431/OraCare-Dental-Website"><img src="https://github.com/Vintaverse-k/Catalogs/raw/main/assets/image3.png" width="240"/></a>
